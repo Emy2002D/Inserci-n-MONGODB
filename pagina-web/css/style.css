@@ -1,0 +1,46 @@
+body {
+  background-color: #f4fdf4;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: #13aa52;
+  font-weight: bold;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+form.card {
+  border-left: 5px solid #13aa52;
+  background-color: #ffffff;
+}
+
+.form-label {
+  color: #0c7a43;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #13aa52 !important;
+  border-color: #13aa52 !important;
+}
+
+.btn-primary:hover {
+  background-color: #0c7a43 !important;
+  border-color: #0c7a43 !important;
+}
+
+.btn-outline-secondary {
+  border-color: #13aa52;
+  color: #13aa52;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #13aa52;
+  color: #fff;
+}
+
+img[alt="MongoDB Logo"] {
+  padding: 0px;
+  background-color: #e9fbe9;
+  border-radius: 8px;
+}
